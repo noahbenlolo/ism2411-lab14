@@ -14,3 +14,16 @@ print(df.isnull().sum())
 #-- Exercise #2--
 df.columns = df.columns.str.lower().str.replace(" ", "_")
 print(df.columns.tolist())
+
+#-- Exercise #3-- 
+print(df.shape) # shape before the (rows, columns)
+df["quantity_sold"] = df["quantity_sold"].fillna(df["quantity_sold"].mean())
+#The quantity_sold with the mean, only 2% is missing so
+# this is a good estimate to keep orders instead of throwing them away.
+
+df = df.dropna(subset=["order_id", "order_date",])
+#drops rows mising the order_id and or order_date,
+#identifying the sale so we cant make them up so those rows are unable to be trusted
+
+print(df.shape) #shape after
+print(df.isnull().sum()) #check for missing values
