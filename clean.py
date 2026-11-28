@@ -41,3 +41,14 @@ print(df.dtypes)
 print(df.duplicated().sum())
 df = df.drop_duplicates()
 print(df.shape)
+
+# -- Exercise #6--
+print(df.describe())
+# 1. the quantity sold being 9999 is not feasible, 
+# it is good to use as a placeholder I dont know for what reason,
+# but its good because it is noticable and changes the numbers drastically.
+# 2. the unit_price and revenue mins are negative, having a negative is in place
+# possibly to showcase a return or refund.
+
+df = df[df["quantity_sold"] != 9999]
+print(df.shape)
