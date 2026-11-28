@@ -36,3 +36,8 @@ df["unit_price"] = df["unit_price"].str.replace("$","").str.replace(",", "").ast
 df["quantity_sold"]=df["quantity_sold"].astype(int)
 df["revenue"] = (df["unit_price"] * df["quantity_sold"]).round(2)
 print(df.dtypes)
+
+#-- Exercise #5--
+print(df.duplicated().sum())
+df = df.drop_duplicates()
+print(df.shape)
