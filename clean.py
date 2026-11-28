@@ -52,3 +52,10 @@ print(df.describe())
 
 df = df[df["quantity_sold"] != 9999]
 print(df.shape)
+
+# -- Exercise #7--
+df.to_csv("data/clean_sales.csv", index=False)
+check = pd.read_csv("data/clean_sales.csv")
+check.info()
+check = pd.read_csv("data/clean_sales.csv", parse_dates=["order_date"])
+check.info()
