@@ -27,3 +27,12 @@ df = df.dropna(subset=["order_id", "order_date",])
 
 print(df.shape) #shape after
 print(df.isnull().sum()) #check for missing values
+
+# -- Exercise #4--
+df["order_date"] = pd.to_datetime(df["order_date"], errors = "coerce")
+print(df["order_date"].isna().sum())
+
+df["unit_price"] = df["unit_price"].str.replace("$","").str.replace(",", "").astype(float)
+df["quantity_sold"]=df["quantity_sold"].astype(int)
+df["revenue"] = (df["unit_price"] * df["quantity_sold"]).round(2)
+print(df.dtypes)
