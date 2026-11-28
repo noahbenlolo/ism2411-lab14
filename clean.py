@@ -1,3 +1,14 @@
+# -- Reflection Questions -- 
+#1. The most ambiguous feeling code is the flag option, the additional information that I would want 
+# before flagging something would be to know why it happened, its kind of putting
+# stuff of to the side to work on later, and its a weird feeling
+#2, I feel like my comments do not give the best example of what I did but I 
+# do feel like they allow someone to somewhat understand what is happening in the code base. 
+#3. After running describe() the most important thing that stuck out to me was the negative revenue. 
+# at first it did not make senese to me but after thinking about it, it made me realize that it can be for all sorts of reasons.
+# such as system failure, bad code desing, wrong input, and or lost and stolen items, and many more other reasons aswell.
+
+
 # -- Exercise #1--
 import pandas as pd 
 df = pd.read_csv("data/messy_sales.csv")
